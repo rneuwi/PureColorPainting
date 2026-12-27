@@ -99,6 +99,41 @@
             "description": "Rear elevation of the garage and shed"
         },
         {
+            "title": "Beam Ceiling & Living Room - Front",
+            "category": "residential",
+            "image": "images/portfolio/residential/ra15.jpeg",
+            "beforeImage": "images/portfolio/residential/rb15.jpeg",
+            "description": "Dark beam ceiling and wall painting"
+        },
+        {
+            "title": "Beam Ceiling & Living Room - Rear",
+            "category": "residential",
+            "image": "images/portfolio/residential/ra16.jpeg",
+            "beforeImage": "images/portfolio/residential/rb16.jpeg",
+            "description": "Rear view of ceiling and paint"
+        },
+        {
+            "title": "Open Kitchen",
+            "category": "residential",
+            "image": "images/portfolio/residential/ra17.jpeg",
+            "beforeImage": "images/portfolio/residential/rb17.jpeg",
+            "description": "Paint of walls and cabinets"
+        },
+        {
+            "title": "Open Living Room Wrap",
+            "category": "residential",
+            "image": "images/portfolio/residential/ra18.jpeg",
+            "beforeImage": "images/portfolio/residential/rb18.jpeg",
+            "description": "Rear view of open living room with window wrap"
+        },
+        {
+            "title": "Door View of Bedroom",
+            "category": "residential",
+            "image": "images/portfolio/residential/ra19.jpeg",
+            "beforeImage": "images/portfolio/residential/rb19.jpeg",
+            "description": "Door view of bedroom"
+        },
+        {
             "title": "Open Kitchen & Living Area",
             "category": "residential",
             "image": "images/portfolio/residential/rs1.jpeg",
@@ -139,6 +174,12 @@
             "category": "residential",
             "image": "images/portfolio/residential/rs7.gif",
             "description": "Full exterior painting project"
+        },
+        {
+            "title": "Residential Bathroom",
+            "category": "residential",
+            "image": "images/portfolio/residential/rs8.gif",
+            "description": "Full bathroom with paint"
         },
         {
             "title": "Machine Shop Storefront",
